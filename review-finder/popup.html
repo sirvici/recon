@@ -1,0 +1,10 @@
+<!doctype html><html lang="en" dir="ltr"><meta charset="utf-8">
+<style>body{width:300px;padding:15px;font:14px/1.6 Arial,sans-serif;color:#123148;background:#f4f8fa}input,button{font:inherit;border-radius:9px;padding:7px;width:100%;box-sizing:border-box;margin:5px 0;border:1px solid #acbec8}button{background:#00685f;color:white;cursor:pointer}h3{margin:0}#error{color:#ad3022}</style>
+<h3>Review Author Finder</h3>
+<p>1. If the map is not open, paste its Google Maps link.</p>
+<input id="url" dir="ltr" placeholder="https://maps.app.goo.gl/…">
+<button id="go">Open map</button>
+<p>2. Open the business page, then click the extension again. It will open the reviews list automatically.</p>
+<form><input id="query" dir="auto" required placeholder="Review author's display name">
+<label><input style="width:auto" type="checkbox" id="partial"> Match part of a name (Ali in Alina)</label>
+<button>Search reviews</button></form><div id="error"></div><script src="popup.js"></script></html>
