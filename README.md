@@ -31,3 +31,7 @@ chmod +x webrecon-advanced.sh
 ```
 
 The script validates the target domain and confines the optional SQL testing URL to that exact domain. Candidate origin IPs are reported for review; the script does not redirect scans to them or modify `/etc/hosts`.
+
+## Review Finder extension
+
+See the [Review Author Finder instructions](review-finder/README.md) to install the browser extension and search Google Maps reviews by author name.
